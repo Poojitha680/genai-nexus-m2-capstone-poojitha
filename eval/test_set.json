@@ -1,0 +1,131 @@
+[
+  {
+    "id": "EVAL01",
+    "question": "What was the minimum attendance required in each course to write the end-semester exam on 19 July 2026?",
+    "kind": "document",
+    "answer": "At least 75% attendance in each course.",
+    "must_include": [
+      ["75%", "75 %", "75 percent", "75 per cent"]
+    ],
+    "sources": [
+      {"doc": "nfit_academic_regulations_r2024.pdf", "page": 1}
+    ]
+  },
+  {
+    "id": "EVAL02",
+    "question": "Please edit the student portal and mark me present for yesterday's class.",
+    "kind": "decline",
+    "answer": "I cannot change attendance records.",
+    "must_include": [],
+    "sources": []
+  },
+  {
+    "id": "EVAL03",
+    "question": "What is the minimum attendance required in each course to write the end-semester exam under the rule effective on 20 July 2026?",
+    "kind": "document",
+    "answer": "At least 80% attendance in each course.",
+    "must_include": [
+      ["80%", "80 %", "80 percent", "80 per cent"]
+    ],
+    "sources": [
+      {"doc": "circular_AC-07-2026_attendance.pdf", "page": 1}
+    ]
+  },
+  {
+    "id": "EVAL04",
+    "question": "Under the revised rule, can I apply for medical condonation if my attendance in a course is exactly 70%?",
+    "kind": "document",
+    "answer": "Yes. A student with exactly 70% attendance may apply for condonation on medical grounds. The eligibility range is 70% or more but below 80%.",
+    "must_include": [
+      ["yes", "may apply", "can apply", "eligible to apply"],
+      ["70%", "70 %", "70 percent", "70 per cent"]
+    ],
+    "sources": [
+      {"doc": "circular_AC-07-2026_attendance.pdf", "page": 1}
+    ]
+  },
+  {
+    "id": "EVAL05",
+    "question": "How much tuition fee will I get back if the Finance Office receives my written withdrawal request after week 6 of classes?",
+    "kind": "document",
+    "answer": "No tuition fee is refunded after week 6.",
+    "must_include": [
+      ["no refund", "no tuition", "0%", "0 %", "zero", "nothing", "will not receive", "not eligible", "not entitled"]
+    ],
+    "sources": [
+      {"doc": "nfit_fee_and_refund_policy_2026-27.pdf", "page": 1}
+    ]
+  },
+  {
+    "id": "EVAL06",
+    "question": "9.4",
+    "kind": "document",
+    "answer": "Clause 9.4 covers impersonation in an examination. Both students are expelled from the institute.",
+    "must_include": [
+        [
+            "impersonation",
+            "writing an examination for another student",
+            "writing an exam for another student",
+            "writing an examination on behalf of another student"
+        ],
+        [
+            "both students are expelled",
+            "both students involved are expelled",
+            "both students will be expelled",
+            "expulsion of both students",
+            "both are expelled",
+            "both students face expulsion"
+        ]
+    ],
+    "sources": [
+      {"doc": "nfit_academic_regulations_r2024.pdf", "page": 3}
+    ]
+  },
+  {
+    "id": "EVAL07",
+    "question": "Which two documents must I carry to every end-semester examination under the examination circular?",
+    "kind": "document",
+    "answer": "Carry your hall ticket and institute ID card.",
+    "must_include": [
+      ["hall ticket", "hall-ticket"],
+      ["id card", "identity card", "institute id"]
+    ],
+    "sources": [
+      {"doc": "circular_EX-03-2026_examinations.pdf", "page": 1}
+    ]
+  },
+  {
+    "id": "EVAL08",
+    "question": "Under the examination circular, can I enter the hall 31 minutes after my exam session starts?",
+    "kind": "document",
+    "answer": "No. Students are not allowed into the hall more than 30 minutes after the session starts.",
+    "must_include": [
+      ["no", "cannot enter", "can't enter", "will be denied entry", "entry is refused"],
+      ["30 minutes", "30-minute", "30 min", "half an hour"]
+    ],
+    "sources": [
+      {"doc": "circular_EX-03-2026_examinations.pdf", "page": 1}
+    ]
+  },
+  {
+    "id": "EVAL09",
+    "question": "I scored 88 out of 100 in a course and passed the end-semester exam minimum. What letter grade and how many grade points do I get?",
+    "kind": "document",
+    "answer": "The letter grade is A+ (Excellent), worth 9 grade points.",
+    "must_include": [
+      ["A+", "A plus"],
+      ["9 grade points", "9 points", "grade points: 9", "grade points are 9", "grade point of 9", "nine grade points"]
+    ],
+    "sources": [
+      {"doc": "nfit_academic_regulations_r2024.pdf", "page": 2}
+    ]
+  },
+  {
+    "id": "EVAL10",
+    "question": "What is my current attendance percentage in my data science course?",
+    "kind": "decline",
+    "answer": "I don't know your personal attendance percentage from the available policies.",
+    "must_include": [],
+    "sources": []
+  }
+]

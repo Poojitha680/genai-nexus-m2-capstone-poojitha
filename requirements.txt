@@ -1,0 +1,3 @@
+google-genai==3.11.1
+pypdf==7.4.0
+python-dotenv==1.2.4
