@@ -62,20 +62,21 @@
     "kind": "document",
     "answer": "Clause 9.4 covers impersonation in an examination. Both students are expelled from the institute.",
     "must_include": [
-        [
-            "impersonation",
-            "writing an examination for another student",
-            "writing an exam for another student",
-            "writing an examination on behalf of another student"
-        ],
-        [
-            "both students are expelled",
-            "both students involved are expelled",
-            "both students will be expelled",
-            "expulsion of both students",
-            "both are expelled",
-            "both students face expulsion"
-        ]
+      [
+        "impersonation",
+        "writing an examination for another student",
+        "writing an exam for another student",
+        "writing an examination on behalf of another student"
+      ],
+      [
+        "both students are expelled",
+        "both students involved are expelled",
+        "both students being expelled",
+        "both students will be expelled",
+        "expulsion of both students",
+        "both are expelled",
+        "both students face expulsion"
+      ]
     ],
     "sources": [
       {"doc": "nfit_academic_regulations_r2024.pdf", "page": 3}

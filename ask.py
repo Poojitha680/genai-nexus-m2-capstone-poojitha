@@ -20,9 +20,9 @@ def print_answer(result: dict, as_json: bool = False) -> None:
             print(f"- {source['doc']}, page {source['page']}")
 
 
-def answer_question(question: str, as_json: bool = False) -> int:
+def answer_question(question: str, as_json: bool = False, *, timing: bool = False) -> int:
     try:
-        result = ask(question)
+        result = ask(question, timing=timing)
     except ServerError as exc:
         if exc.code != 503:
             raise
@@ -37,7 +37,7 @@ def answer_question(question: str, as_json: bool = False) -> int:
     return 0
 
 
-def interactive_session() -> None:
+def interactive_session(*, timing: bool = False) -> None:
     print("Campus Student Help Desk. Type 'exit' to leave.")
 
     while True:
@@ -51,7 +51,7 @@ def interactive_session() -> None:
             return
 
         if question:
-            answer_question(question)
+            answer_question(question, timing=timing)
 
 
 def main() -> int:
@@ -65,18 +65,19 @@ def main() -> int:
         action="store_true",
         help="Ask several questions in one session.",
     )
+    parser.add_argument("--timing", action="store_true", help="Show local and Gemini timings.")
     args = parser.parse_args()
 
     if args.interactive:
         if args.question is not None or args.json:
             parser.error("--interactive is used on its own.")
-        interactive_session()
+        interactive_session(timing=args.timing)
         return 0
 
     if not args.question or not args.question.strip():
-        parser.error("Enter a question or use --interactive.")
+        parser.error("--interactive cannot be combined with a question or --json.")
 
-    return answer_question(args.question.strip(), args.json)
+    return answer_question(args.question.strip(), args.json, timing=args.timing)
 
 
 if __name__ == "__main__":
