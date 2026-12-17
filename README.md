@@ -18,6 +18,14 @@ declines when the policies cannot establish an answer.
 ```powershell
 python .\ask.py "What is the tuition fee refund if I withdraw in week 3?"
 ```
+### Interactive mode
+
+```powershell
+python .\ask.py --interactive
+```
+
+Enter one question at a time. Type `exit` to leave. Each question is handled
+independently, and the session reuses the parsed PDF chunks.
 
 ## Run evaluations
 

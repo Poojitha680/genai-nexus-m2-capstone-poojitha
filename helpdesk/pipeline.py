@@ -10,7 +10,7 @@ from .chunker import chunk_pages
 from .evidence import build_evidence, format_evidence
 from .pdf_loader import load_pages
 from .retriever import retrieve
-
+from functools import lru_cache
 
 ENV_PATH = Path(__file__).resolve().parents[1] / ".env"
 
@@ -56,9 +56,11 @@ def unknown_answer() -> dict:
         "dont_know": True,
     }
 
-
+@lru_cache(maxsize=1)
+def get_chunks():
+    return chunk_pages(load_pages())
 def ask(question: str) -> dict:
-    chunks = chunk_pages(load_pages())
+    chunks = get_chunks()
     hits = retrieve(question, chunks)
     if not hits:
         return unknown_answer()
