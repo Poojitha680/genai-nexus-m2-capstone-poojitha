@@ -4,6 +4,7 @@ A terminal-based help desk for the fictional Northfield Institute of Technology.
 It answers questions from campus PDFs, cites the PDF filename and page, and
 declines when the policies cannot establish an answer.
 
+**Demo Video**:https://drive.google.com/file/d/17SZfeTiSmRDAtvLG-el1LXsJxIn6zoAs/view?usp=sharing
 ## Setup
 
 1. Create a virtual environment with `py -m venv .venv`.
